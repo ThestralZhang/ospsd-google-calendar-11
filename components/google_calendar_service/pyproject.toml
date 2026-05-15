@@ -3,7 +3,7 @@ name = "google-calendar-service"
 version = "0.1.0"
 description = "FastAPI service for Google Calendar client"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "calendar-client-api",
     "google-calendar-client-impl",

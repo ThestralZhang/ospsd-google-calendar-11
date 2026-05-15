@@ -3,7 +3,7 @@ name = "openai-ai-client-impl"
 version = "0.1.0"
 description = "OpenAI implementation of the AI client"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "ai-client-api",
     "openai",

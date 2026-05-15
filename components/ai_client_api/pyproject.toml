@@ -3,7 +3,7 @@ name = "ai-client-api"
 version = "0.1.0"
 description = "Abstract AI client interface for HW3"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = []
 
 [build-system]

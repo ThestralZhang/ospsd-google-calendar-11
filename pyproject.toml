@@ -3,7 +3,7 @@ name = "ospsd-team-11"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
@@ -46,7 +46,7 @@ issue-tracker-adapter = { git = "https://github.com/somadisingh/ospsd-team7-issu
 
 [tool.ruff]
 line-length = 130
-target-version = "py313"
+target-version = "py312"
 exclude = [
     "components/google_calendar_service_api_client", # Exclude generated client code from linting
 ]

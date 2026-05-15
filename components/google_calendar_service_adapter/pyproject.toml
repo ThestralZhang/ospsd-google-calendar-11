@@ -2,7 +2,7 @@
 name = "google-calendar-service-adapter"
 version = "0.1.0"
 description = "Adapter that implements CalendarClient API over HTTP using the auto-generated service client"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "calendar-client-api",
     "google-calendar-service-client",
